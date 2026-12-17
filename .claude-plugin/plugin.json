@@ -8,6 +8,11 @@
     "url": "https://www.agencia100.com.br"
   },
   "homepage": "https://www.agencia100.com.br/conector",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://www.agencia100.com.br/conector",
+  "supportUrl": "https://www.agencia100.com.br/conector#suporte",
+  "privacyPolicyUrl": "https://www.agencia100.com.br/privacidade",
+  "termsOfServiceUrl": "https://www.agencia100.com.br/termos",
   "repository": "https://github.com/valedosul55-sketch/agencia100-conector",
   "license": "MIT",
   "keywords": [

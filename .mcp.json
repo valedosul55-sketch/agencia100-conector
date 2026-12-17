@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "agencia100": {
+      "type": "http",
+      "url": "https://api.agencia100.com.br/mcp"
+    }
+  }
+}

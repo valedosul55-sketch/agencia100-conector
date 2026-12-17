@@ -1,0 +1,11 @@
+{
+  "name": "agencia100-conector",
+  "version": "1.0.0",
+  "description": "Leia marcas, posts, métricas e melhores horários do Agência 100 e crie rascunhos de post. Publicar continua com uma pessoa.",
+  "mcpServers": {
+    "agencia100": {
+      "httpUrl": "https://api.agencia100.com.br/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

@@ -78,5 +78,5 @@ tools are in Brazilian Portuguese.
 
 ## Licença
 
-[MIT](LICENSE). A licença vale para os arquivos deste repositório. O serviço segue os
-[Termos de Uso](https://www.agencia100.com.br/termos). Empresa: REFEICARD ADMINISTRADORA DE CONVENIOS E TURISMO LTDA, CNPJ 00.801.272/0001-90.
+[MIT](LICENSE). A licença vale para os arquivos deste repositório e não cobre o nome nem a marca Agência 100. O serviço
+segue os [Termos de Uso](https://www.agencia100.com.br/termos). Empresa: REFEICARD ADMINISTRADORA DE CONVENIOS E TURISMO LTDA, CNPJ 00.801.272/0001-90.
